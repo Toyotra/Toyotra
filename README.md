@@ -8,3 +8,5 @@ Direct your soul in the essence of hate
 To draw the blood of the master
 Flee
 The stains on your wings now carry the free
+
+[jadmenkara.com](https://jadmenkara.com)
